@@ -1,0 +1,5 @@
+auth-profiles.json
+*.bak
+*.log
+logs/
+secrets/
