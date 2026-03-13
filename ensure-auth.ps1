@@ -1,0 +1,1 @@
+[System.IO.File]::WriteAllText("C:\Users\scott\.openclaw\agents\main\agent\auth-profiles.json", '{"ollama:local":{"type":"token","provider":"ollama","token":"ollama-local"},"lastGood":{"ollama":"ollama:local"}}')
